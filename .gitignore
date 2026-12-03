@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.py[cod]
+data/users.json
+data/users.tmp
+data/review-audit.jsonl
+.env
+data/idia_knowledge.sqlite3
